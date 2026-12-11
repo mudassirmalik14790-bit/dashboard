@@ -1,0 +1,10 @@
+date,type,category,amount,note
+2026-09-05,Income,Sales,12000,
+2026-09-12,Expense,Rent,3000,
+2026-09-20,Expense,Salaries,4000,
+2026-10-04,Income,Sales,14500,
+2026-10-11,Expense,Rent,3000,
+2026-10-22,Expense,Salaries,4200,
+2026-11-06,Income,Sales,17000,
+2026-11-13,Expense,Rent,3000,
+2026-11-24,Expense,Marketing,2500,
